@@ -160,11 +160,11 @@ usage: jai [--research | --build | --teach | --coffee] [--any] <problem>
   </picture>
 </p>
 
-<!-- The quote card reads quotes.json in this repository. It holds one quote, so the card always shows it. -->
+<!-- The quote card reads quotes.json in this repository. It holds one quote, so the card always shows it. No animation setting, so it stays still. -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-quotes-bay.vercel.app/quote?theme=dark&animation=grow_out_in&borderColor=2B2B30&quotesUrl=https://raw.githubusercontent.com/Jai2501/Jai2501/main/quotes.json" />
-    <img alt="Not everything that can be counted counts, and not everything that counts can be counted. (William Bruce Cameron)" src="https://github-readme-quotes-bay.vercel.app/quote?animation=grow_out_in&borderColor=D4D4CE&quotesUrl=https://raw.githubusercontent.com/Jai2501/Jai2501/main/quotes.json" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-quotes-bay.vercel.app/quote?theme=dark&borderColor=2B2B30&quotesUrl=https://raw.githubusercontent.com/Jai2501/Jai2501/main/quotes.json" />
+    <img alt="Not everything that can be counted counts, and not everything that counts can be counted. (William Bruce Cameron)" src="https://github-readme-quotes-bay.vercel.app/quote?borderColor=D4D4CE&quotesUrl=https://raw.githubusercontent.com/Jai2501/Jai2501/main/quotes.json" />
   </picture>
 </p>
 
