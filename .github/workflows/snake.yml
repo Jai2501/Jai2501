@@ -1,12 +1,12 @@
 # Draws the snake that eats the contribution graph on the profile README, in the website's
 # colours, and publishes the two pictures (dark and light) to the `output` branch of this
-# repository, where README.md reads them. Runs once a day, on every push to main, and on demand
+# repository, where README.md reads them. Runs once a week, on every push to main, and on demand
 # (Actions > Snake > Run workflow).
 name: Snake
 
 on:
   schedule:
-    - cron: "23 4 * * *" # every day, 04:23 UTC
+    - cron: "23 4 * * 1" # Mondays 04:23 UTC (12:23 in Singapore)
   workflow_dispatch:
   push:
     branches: [main]

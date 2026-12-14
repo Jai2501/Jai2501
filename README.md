@@ -152,7 +152,7 @@ usage: jai [--research | --build | --teach | --coffee] [--any] <problem>
   </picture>
 </p>
 
-<!-- Redrawn every day by .github/workflows/snake.yml in this repository. -->
+<!-- Redrawn every Monday by .github/workflows/snake.yml in this repository. -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jai2501/Jai2501/output/snake-dark.svg" />
